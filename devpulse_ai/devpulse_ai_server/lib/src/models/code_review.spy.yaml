@@ -1,0 +1,11 @@
+class: CodeReview
+table: code_reviews
+fields:
+  title: String
+  language: String
+  originalCode: String
+  summary: String
+  bugsAndRisks: String
+  timeComplexity: String
+  refactoredCode: String
+  createdAt: DateTime
